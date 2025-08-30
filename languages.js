@@ -1,0 +1,62 @@
+const languageTexts = {
+  en: {
+    lang: "en-US",
+    landingHeading: "Rhythm Accuracy Test",
+    landingInstructions: "Press Enter to start the test, Press L to open the language menu.",
+    languageMenuHeading: "Select Language:",
+    languageMenuInstructions: "Move with the Up and Down arrows to select languages, Press the Right arrow to set selected language, press the Left arrow to close the language menu.",
+    testInProgressHeading: "Test In Progress",
+    testInstructionsPre: "Press the spacebar for preparation. After 16 presses, the test will begin, the beat will fade out, and your intervals between presses will be measured.",
+    testEndedHeading: "Test Ended",
+    countdownThree: "Three",
+    countdownTwo: "Two",
+    countdownOne: "One",
+    countdownStart: "Start!",
+    resultAnnouncement: "Congratulations! You scored {percentage}%. Press R to retry, press Enter to return to the menu.",
+    languageSetAnnouncement: "Language set to {languageName}",
+    narratorLabel: "Narrator",
+    startTestButtonText: "Start test",
+    languageButtonText: "Language",
+    backButtonText: "Back",
+    retryButtonText: "Retry",
+    backToMainButtonText: "Main Menu",
+    setLanguageButtonText: "Set Language",
+    resultTablePress: "Press #",
+    resultTableOffset: "Offset",
+    resultTablePoints: "Points",
+    languageNames: {
+      en: "English",
+      bg: "Bulgarian"
+    }
+  },
+  bg: {
+    lang: "bg-BG",
+    landingHeading: "Тест за ритмична точност",
+    landingInstructions: "Натиснете Enter, за да започнете теста, Натиснете L, за да отворите менюто с езици.",
+    languageMenuHeading: "Изберете език:",
+    languageMenuInstructions: "Използвайте стрелките нагоре и надолу, за да изберете език, Натиснете стрелка надясно, за да зададете избрания език, натиснете стрелка наляво, за да затворите менюто с езици.",
+    testInProgressHeading: "Тестване...",
+    testInstructionsPre: "Натиснете интервал за подготовка. След 16 натискания, тестът ще започне, битът ще затихне постепенно и ще се измерят интервалите между натисканията.",
+    testEndedHeading: "Тестът приключи",
+    countdownThree: "Три",
+    countdownTwo: "Две",
+    countdownOne: "Едно",
+    countdownStart: "Старт!",
+    resultAnnouncement: "Поздравления! Вие получихте {percentage}%. Натиснете R за да опитате отново, натиснете Enter за връщане в менюто.",
+    languageSetAnnouncement: "Език променен на {languageName}",
+    narratorLabel: "Преводач",
+    startTestButtonText: "Започни теста",
+    languageButtonText: "Език",
+    backButtonText: "Назад",
+    retryButtonText: "Опитай отново",
+    backToMainButtonText: "Начално Меню",
+    setLanguageButtonText: "Задай езика",
+    resultTablePress: "Натискане #",
+    resultTableOffset: "Точност",
+    resultTablePoints: "Точки",
+    languageNames: {
+      en: "Английски",
+      bg: "Български"
+    }
+  }
+};

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rhythm Accuracy Test Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="narratorToggleContainer">
+    <label class="switch" for="narratorToggle">
+      <input type="checkbox" id="narratorToggle" checked>
+      <span class="slider"></span>
+    </label>
+    <span id="narratorText">Narrator</span>
+  </div>
+
+  <div id="landingPage">
+    <h1 id="landingHeading"></h1>
+    <p id="landingInstructions"></p>
+    <div class="button-container">
+      <button id="startTestButton" class="button"></button>
+      <button id="languageButton" class="button"></button>
+    </div>
+    <div id="languageMenu" class="hidden">
+      <p id="languageMenuHeading"></p>
+      <ul id="languageList" class="custom-list"></ul>
+      <p id="languageMenuInstructionsDisplay"></p>
+      <div class="button-container language-buttons">
+        <button id="setLanguageButton" class="button"></button>
+        <button id="backButton" class="button"></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="testPage" class="hidden">
+    <h1 id="testHeading"></h1>
+    <p id="testInstructions"></p>
+    <div id="pulse" class="circle"></div>
+    <audio id="beatAudio" loop>
+      <source src="sounds/kick.wav" type="audio/wav">
+      Your browser does not support the audio element.
+    </audio>
+    <div id="result" class="hidden">
+      <div class="button-container">
+        <button id="retryButton" class="button"></button>
+        <button id="backToMainButton" class="button"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="languages.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
